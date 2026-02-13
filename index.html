@@ -2,17 +2,189 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="description" content="All HTML tags example">
+    <meta name="keywords" content="HTML, Tags, Example">
+    <meta name="author" content="Your Name">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The use of css</title>
+    <title>All HTML Tags Example</title>
+    <link rel="stylesheet" href="#">
+    <style>
+        body { font-family: Arial; }
+        section { margin: 20px 0; }
+    </style>
+    <script>
+        function showMessage() {
+            alert("Button Clicked!");
+        }
+    </script>
 </head>
+
 <body>
 
-    <div>
-        <h1>Css use</h1>
-         <p>Here is the explain the use of the css</p>
+<header>
+    <h1>Main Heading</h1>
+    <nav>
+        <a href="#about">About</a> |
+        <a href="#form">Form</a>
+    </nav>
+</header>
 
+<main>
 
-    </div>
-    
+<section id="text">
+    <h2>Text Formatting</h2>
+    <p>This is a <b>bold</b>, <strong>strong</strong>, <i>italic</i>, <em>emphasized</em> text.</p>
+    <p><mark>Marked</mark>, <small>Small</small>, <del>Deleted</del>, <ins>Inserted</ins></p>
+    <p>H<sub>2</sub>O and X<sup>2</sup></p>
+    <blockquote>This is a blockquote</blockquote>
+    <q>This is inline quote</q>
+    <abbr title="Hyper Text Markup Language">HTML</abbr>
+    <address>Written by Amit</address>
+    <code>console.log("Hello")</code>
+    <pre>Preformatted text</pre>
+</section>
+
+<section>
+    <h2>Lists</h2>
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+    </ul>
+
+    <ol>
+        <li>First</li>
+        <li>Second</li>
+    </ol>
+
+    <dl>
+        <dt>HTML</dt>
+        <dd>Markup Language</dd>
+    </dl>
+</section>
+
+<section>
+    <h2>Links & Media</h2>
+    <a href="https://www.google.com" target="_blank">Google</a><br><br>
+
+    <img src="https://via.placeholder.com/150" alt="Sample Image">
+
+    <figure>
+        <img src="https://via.placeholder.com/100" alt="Figure">
+        <figcaption>Sample Caption</figcaption>
+    </figure>
+
+    <audio controls>
+        <source src="#" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+    <video width="320" height="240" controls>
+        <source src="#" type="video/mp4">
+    </video>
+</section>
+
+<section>
+    <h2>Table</h2>
+    <table border="1">
+        <caption>Student Data</caption>
+        <colgroup>
+            <col span="1" style="background-color: lightgray">
+            <col span="1">
+        </colgroup>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Marks</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Amit</td>
+                <td>90</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td>Total</td>
+                <td>90</td>
+            </tr>
+        </tfoot>
+    </table>
+</section>
+
+<section id="form">
+    <h2>Form Elements</h2>
+    <form>
+        <fieldset>
+            <legend>Personal Info</legend>
+
+            <label>Name:</label>
+            <input type="text"><br><br>
+
+            <label>Email:</label>
+            <input type="email"><br><br>
+
+            <label>Password:</label>
+            <input type="password"><br><br>
+
+            <label>Gender:</label>
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female<br><br>
+
+            <label>Hobbies:</label>
+            <input type="checkbox"> Coding
+            <input type="checkbox"> Reading<br><br>
+
+            <label>Birthday:</label>
+            <input type="date"><br><br>
+
+            <label>Color:</label>
+            <input type="color"><br><br>
+
+            <label>Range:</label>
+            <input type="range"><br><br>
+
+            <label>File:</label>
+            <input type="file"><br><br>
+
+            <textarea rows="4" cols="30"></textarea><br><br>
+
+            <select>
+                <option>Option 1</option>
+                <option>Option 2</option>
+            </select><br><br>
+
+            <button type="button" onclick="showMessage()">Click Me</button>
+            <input type="submit">
+            <input type="reset">
+        </fieldset>
+    </form>
+</section>
+
+<section>
+    <h2>Semantic Elements</h2>
+    <article>
+        <h3>Article Title</h3>
+        <p>This is article content.</p>
+    </article>
+
+    <aside>
+        <p>This is aside content.</p>
+    </aside>
+
+    <details>
+        <summary>More Info</summary>
+        <p>Hidden content here.</p>
+    </details>
+
+    <time datetime="2026-02-12">February 12, 2026</time>
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 All Tags Example</p>
+</footer>
+
 </body>
 </html>
